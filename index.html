@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+
+<html lang="pt-br" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Exemplo com select</title>
+   
+</head>
+<body>
+    <form action="">
+        <label for="select_curso">Cursos:</label>
+        <select id="select_curso" nome="cursos">
+            <optgroup label="FrontEnd">
+                <option value="">(selecione)</option>
+                <option value="1">HTML</option>
+                <option value="2">CSS</option>
+                <option value="3">JAVASCRIPT</option>
+            </optgroup>
+            <optgroup label="BackEnd">
+                <option value="4">PHP</option>
+                <option value="5">NODEJS</option>
+                <option value="6">PYTHON</option>
+            </optgroup>
+</select>
+        <button type="submit">Enviar</button>
+    <button onclick="clicou">não clike aqui!</button>
+    </form>
+    <script>
+        function clicou() {
+            alert("clicou no botão");
+        }
+        alert("pagina carregada com sucesso!!");
+    </script>
+</body>
+</html>
